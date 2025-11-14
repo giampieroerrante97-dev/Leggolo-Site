@@ -1,0 +1,220 @@
+/* FONT */
+body {
+    font-family: 'Lexend', sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+    color: #1b1b1b;
+}
+
+/* CONTAINER */
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ffffff;
+    padding: 15px 0;
+    border-bottom: 1px solid #e6e6e6;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #1f49ff;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 0 40px 0;
+}
+
+.hero-title {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    color: #444;
+    max-width: 800px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 18px;
+}
+
+.btn-primary {
+    background: #1f49ff;
+    padding: 14px 34px;
+    border-radius: 12px;
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #1536cc;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #1f49ff;
+    padding: 14px 34px;
+    border-radius: 12px;
+    border: 2px solid #1f49ff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.btn-secondary:hover {
+    background: #eaf0ff;
+}
+
+/* HOW IT WORKS BOX */
+.how-section {
+    padding: 20px 0 60px 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.how-box {
+    background: #ffffff;
+    width: 480px;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0px 4px 18px rgba(0,0,0,0.08);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.how-box h3 {
+    margin-top: 0;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.how-powered {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* —————————— tutto il tuo style.css —————————— */
+
+
+/* —————————— FINE —————————— */
+/* Incolla qui sotto: */
+
+.map-area {
+    margin-top: 30px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 22px;
+    min-height: 260px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.map-node {
+    padding: 14px 22px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+    border: 2px solid transparent;
+}
+
+.map-node:hover {
+    transform: scale(1.05);
+}
+
+.node-title {
+    background: #1f49ff;
+    color: #fff;
+}
+
+.node-subtitle {
+    background: #dbe4ff;
+    color: #1f49ff;
+}
+
+.node-concept {
+    background: #e9ffe0;
+    color: #2d7a00;
+}
+
+.node-subconcept {
+    background: #fff3d9;
+    color: #b06500;
+}
+
+.explanation-box {
+    margin-top: 25px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    font-size: 18px;
+    min-height: 150px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 680px;
+    height: 180px;
+    padding: 14px;
+    font-size: 18px;
+    border-radius: 14px;
+    border: 2px solid #dfe4ea;
+    background: #fff;
+}

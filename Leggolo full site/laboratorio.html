@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio AI – Leggolo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- html2canvas per salvare la mappa -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner container">
+            <div class="logo-area">
+                <img src="logo.png" class="logo">
+                <span class="logo-text">Leggolo</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="progetto.html">Progetto</a></li>
+                <li><a class="active" href="laboratorio.html">Laboratorio AI</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="lab-container container">
+
+        <h1 class="lab-title">Laboratorio AI</h1>
+        <p class="lab-subtitle">Incolla un testo e ottieni una mappa concettuale strutturata con nodi cliccabili e spiegazioni chiare.</p>
+
+        <textarea id="userInput" class="input-area" placeholder="Incolla qui il testo..."></textarea>
+
+        <div class="button-row">
+            <button id="generateBtn" class="btn-primary">Genera Mappa</button>
+            <button id="saveBtn" class="btn-secondary">Scarica PNG</button>
+        </div>
+
+        <p id="status" class="status">In attesa del testo...</p>
+
+        <!-- AREA DELLA MAPPA -->
+        <div id="mapContainer" class="map-area"></div>
+
+        <!-- AREA DELLA SPIEGAZIONE -->
+        <div id="explanationBox" class="explanation-box">Clicca un nodo per leggere la spiegazione...</div>
+
+    </section>
+
+    <script src="laboratorio.js"></script>
+</body>
+</html>
